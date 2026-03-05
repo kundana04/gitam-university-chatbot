@@ -11,26 +11,26 @@ COURSES
 GITAM offers undergraduate, postgraduate and doctoral programs.
 
 UNDERGRADUATE PROGRAMS
-B.Tech
-BBA
-BCA
-B.Com
-B.Sc
+B.Tech,
+BBA ,
+BCA ,
+B.Com ,
+B.Sc .
 
 POSTGRADUATE PROGRAMS
-MBA
-M.Tech
-MCA
-M.Sc
+MBA ,
+M.Tech ,
+MCA ,
+M.Sc .
 
 ENGINEERING SPECIALIZATIONS
-Computer Science Engineering
-Artificial Intelligence
-Data Science
-Mechanical Engineering
-Civil Engineering
-Electrical Engineering
-Electronics and Communication Engineering
+Computer Science Engineering,
+Artificial Intelligence,
+Data Science,
+Mechanical Engineering,
+Civil Engineering,
+Electrical Engineering,
+Electronics and Communication Engineering.
 
 ADMISSION PROCESS
 Admissions are conducted through the GAT (GITAM Admission Test).
@@ -54,14 +54,14 @@ ADVANCED LABORATORIES
 The university provides multiple advanced laboratories including artificial intelligence labs, robotics labs, data science labs and electronics laboratories.
 
 TOP RECRUITERS
-Amazon
-Microsoft
-TCS
-Infosys
-Deloitte
-Accenture
-Wipro
-Capgemini
+Amazon,
+Microsoft,
+TCS,
+Infosys,
+Deloitte,
+Accenture,
+Wipro,
+Capgemini.
 
 PLACEMENT PACKAGE
 In some years the highest placement package reached around ₹40–45 LPA.
@@ -70,40 +70,40 @@ HOSTEL
 GITAM provides hostel facilities for boys and girls.
 
 HOSTEL FACILITIES
-WiFi
-Dining halls
-Study rooms
-Security
+WiFi,
+Dining halls,
+Study rooms,
+Security.
 
 CAMPUS FACILITIES
-Libraries
-Laboratories
-Sports complexes
-Cafeterias
-Health centers
+Libraries,
+Laboratories,
+Sports complexes,
+Cafeterias,
+Health centers.
 
 LABORATORIES
-Artificial Intelligence labs
-Robotics labs
-Data science labs
-Mechanical workshops
+Artificial Intelligence labs,
+Robotics labs,
+Data science labs,
+Mechanical workshops.
 
 DEPARTMENTS
-Computer Science
-Mechanical Engineering
-Civil Engineering
-Electrical Engineering
-Management
-Sciences
-Pharmacy
-Law
+Computer Science,
+Mechanical Engineering,
+Civil Engineering,
+Electrical Engineering,
+Management,
+Sciences,
+Pharmacy,
+Law.
 
 STUDENT CLUBS
-Technical clubs
-Coding clubs
-Entrepreneurship clubs
-Cultural clubs
-Sports clubs
+Technical clubs,
+Coding clubs,
+Entrepreneurship clubs,
+Cultural clubs,
+Sports clubs.
 
 SCHOLARSHIPS
 Scholarships are available for meritorious students.
@@ -140,12 +140,12 @@ The mission of GITAM is to provide quality education, promote research and devel
 
 SCHOOLS
 The university includes multiple academic schools such as:
-School of Technology
-School of Business
-School of Science
-School of Pharmacy
-School of Law
-School of Humanities and Social Sciences
+School of Technology,
+School of Business,
+School of Science,
+School of Pharmacy,
+School of Law,
+School of Humanities and Social Sciences.
 
 PROGRAM STRUCTURE
 Academic programs include lectures, laboratory sessions, projects, internships and research activities.
